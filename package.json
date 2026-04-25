@@ -1,0 +1,21 @@
+{
+  "name": "lab-mst-system-design",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "angular": "^1.8.3",
+    "express": "^5.2.1",
+    "http": "^0.0.1-security",
+    "http-proxy-middleware": "^3.0.5",
+    "middleware": "^1.0.0",
+    "proxy": "^4.0.0"
+  }
+}
